@@ -1,0 +1,2 @@
+# HADAPI-PEDIA
+Portal Berita
